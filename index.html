@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مواقع د. أحمد أبو اليزيد التعليمية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--paper:#faf6ec;--card:#fffdf8;--ink:#1f2a24;--muted:#6a6f68;--green:#0b3d2c;--gold:#b08a2e;--gold-2:#d8b45a;
+  --teal:#1e5a57;--line:#e6dcc6;--kufi:"Reem Kufi","Amiri",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Amiri,serif;font-size:19px;line-height:1.9;
+  min-height:100vh;display:flex;flex-direction:column}
+header{text-align:center;padding:56px 18px 36px}
+header h1{font-family:var(--kufi);font-size:clamp(30px,5vw,44px);margin:0;color:var(--green);line-height:1.4}
+header p{margin:6px 0 0;color:var(--muted);font-size:20px}
+header .divider{color:var(--gold-2);letter-spacing:.5em;margin-top:10px}
+main{flex:1;max-width:920px;width:100%;margin:0 auto 40px;padding:0 16px;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.site{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:inherit;
+  background:var(--card);border:1px solid var(--line);border-top:5px solid;border-radius:14px;padding:26px 24px 22px;
+  box-shadow:0 6px 18px rgba(11,61,44,.08);transition:transform .15s,box-shadow .15s}
+.site:hover,.site:focus-visible{transform:translateY(-3px);box-shadow:0 10px 26px rgba(11,61,44,.16);outline:none}
+.site.qawafi{border-top-color:var(--teal)}
+.site.fiqh{border-top-color:var(--gold)}
+.badge{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;margin-bottom:12px}
+.qawafi .badge img{width:150px;height:150px;border-radius:50%;box-shadow:0 4px 14px rgba(31,42,68,.16)}
+.fiqh .badge{background:radial-gradient(circle at 50% 30%,#145a41 0%,var(--green) 70%);color:#f6eedb;
+  border:2px solid var(--gold-2);font-size:20px;line-height:1.5;font-weight:700}
+.fiqh .badge small{display:block;color:var(--gold-2);font-size:14px;font-family:var(--kufi);font-weight:500}
+.site h2{font-family:var(--kufi);font-size:26px;margin:4px 0 2px}
+.qawafi h2{color:var(--teal)}.fiqh h2{color:var(--green)}
+.site p{margin:0;color:var(--muted);font-size:18px}
+.go{margin-top:14px;font-family:var(--kufi);font-size:17px;padding:4px 22px;border-radius:999px;color:#fff}
+.qawafi .go{background:var(--teal)}.fiqh .go{background:var(--green)}
+footer{text-align:center;color:var(--muted);font-size:15px;padding:0 16px 26px}
+</style>
+</head>
+<body>
+<header>
+  <h1>مواقع تعليمية</h1>
+  <p>إعداد: د. أحمد أبو اليزيد</p>
+  <div class="divider">◆ ◆ ◆</div>
+</header>
+<main>
+  <a class="site qawafi" href="Qawafi/">
+    <span class="badge"><img src="assets/qawafi-logo.png" alt="شعار قوافي المستقبل"></span>
+    <h2>قوافي المستقبل</h2>
+    <p>مدرسة الشعر العربي للأطفال: مختاراتٌ من الشعر مشكولةٌ ومقطَّعةٌ ومشروحة، وحكايات شوقي، ومثلث قطرب، وقصص الأخلاق.</p>
+    <span class="go">ادخل الموقع ←</span>
+  </a>
+  <a class="site fiqh" href="Fiqh/">
+    <span class="badge"><span>شَرْحُ مَتْنِ<br>أَبِي شُجَاع<small>الفقه الشافعي</small></span></span>
+    <h2>شرح متن أبي شجاع</h2>
+    <p>دروسٌ في الفقه الشافعي من «الغاية والتقريب» لطلاب السنة الأولى في معهد الإمام النووي: كتاب الطهارة وكتاب الصلاة.</p>
+    <span class="go">ادخل الموقع ←</span>
+  </a>
+</main>
+<footer>جميع المواقع مجانية للتعلّم</footer>
+</body>
+</html>
